@@ -53,3 +53,10 @@ Sample Superstore dataset. Add the original dataset source link here.
 
 ## Conclusion
 This project demonstrates practical Excel skills in data cleaning, analysis, visualization, dashboard development, and business reporting.
+
+## 👩‍💻 Author
+
+**Nimisha S**  
+Aspiring Data Analyst
+
+[GitHub](https://github.com/NimishaSubramanian)
